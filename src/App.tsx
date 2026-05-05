@@ -74,33 +74,33 @@ function App() {
 
 
   return (
-    <Box bg="gray.900" minH="100vh" py={8}>
+    <Box bg="purple.300" minH="100vh" py={8}>
       <Container maxW="650px">
         <VStack gap={5} align="stretch">
-          <Box bg="gray.800" p={6} borderRadius="2xl" boxShadow="md">
+          <Box bg="purple.400" p={6} borderRadius="2xl" boxShadow="md">
             <Heading size="lg" color="white">
               🤠 Yapper 📣
             </Heading>
-            <Text color="gray.400" mt={2}>
+            <Text color="purple.900" mt={2}>
               A simple Twitter-style homepage built with React and Chakra UI.
             </Text>
           </Box>
 
-          <Box bg="gray.800" p={5} borderRadius="2xl" boxShadow="md">
+          <Box bg="purple.400" p={5} borderRadius="2xl" boxShadow="md">
             <VStack gap={3} align="stretch">
               <Text fontWeight="bold" color="white">
                 Create a post
               </Text>
               <Input
                 placeholder="What's happening?"
-                bg="gray.700"
-                borderColor="gray.600"
+                bg="purple.200"
+                borderColor="purple.800"
                 color="white"
                 value={input}
                 // Every time the user types, update input
                 onChange={(userText)=> setInput(userText.target.value)}
               />
-              <Button alignSelf="flex-end" bg="blue.500" color="white"
+              <Button alignSelf="flex-end" bg="purple.400" color="white"
               onClick={handleYap}
               >
                 Yap
@@ -111,12 +111,12 @@ function App() {
           {tweets.map((tweet) => (
             <Box
               key={tweet.username}
-              bg="gray.800"
+              bg="purple.600"
               p={5}
               borderRadius="2xl"
               boxShadow="md"
               border="1px solid"
-              borderColor="gray.700"
+              borderColor="purple.700"
             >
               <VStack align="stretch" gap={3}>
                 <HStack justify="space-between" align="start">
@@ -125,9 +125,9 @@ function App() {
                       <Text fontWeight="bold" color="white">
                         {tweet.name}
                       </Text>
-                      <Badge colorPalette="blue">{tweet.tag}</Badge>
+                      <Badge colorPalette="purple">{tweet.tag}</Badge>
                     </HStack>
-                    <Text color="gray.400" fontSize="sm">
+                    <Text color="purple.200" fontSize="sm">
                       {tweet.username} · {timeAgo(tweet.createdAt)}
                     </Text>
                   </Box>
@@ -135,7 +135,7 @@ function App() {
 
                 <Text color="white">{tweet.text}</Text>
 
-                <HStack gap={6} color="gray.400" fontSize="sm">
+                <HStack gap={6} color="purple.300" fontSize="sm">
                   <Text>💬 {tweet.replies ?? 0}</Text>
                   <Text>❤️ {tweet.likes ?? 0}</Text>
                   <Text>🔁 Share</Text>
