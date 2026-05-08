@@ -74,7 +74,7 @@ function App() {
 
 
   return (
-    <Box bg="purple.300" minH="100vh" py={8}>
+    <Box bg="purple.400" minH="100vh" py={8}>
       <Container maxW="650px">
         <VStack gap={5} align="stretch">
           <Box bg="purple.400" p={6} borderRadius="2xl" boxShadow="md">
